@@ -45,7 +45,7 @@
 >
 >The module includes the PostgreSQL connector to interact with the PostgreSQL database.
 >
->-`execute_query_from_config`: Execute a query from local path and with a certain set of parameter configurations.
+>- `execute_query_from_config`: Execute a query from local path and with a certain set of parameter configurations.
 >
->-`tables_exists`: Check if a table exists in the database.
+>- `tables_exists`: Check if a table exists in the database.
 >
