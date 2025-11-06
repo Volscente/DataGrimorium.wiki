@@ -49,3 +49,5 @@
 >
 >- `tables_exists`: Check if a table exists in the database.
 >
+>- `upload_dataframe`: Upload a DataFrame to a PostgreSQL table.
+>
