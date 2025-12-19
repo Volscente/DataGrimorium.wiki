@@ -47,6 +47,8 @@
 >
 >- `execute_query_from_config`: Execute a query from local path and with a certain set of parameter configurations.
 >
+>- `schema_exists`: Check if a schema exists in the database.
+>
 >- `tables_exists`: Check if a table exists in the database.
 >
 >- `upload_dataframe`: Upload a DataFrame to a PostgreSQL table.
